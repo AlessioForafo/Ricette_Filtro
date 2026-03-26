@@ -1,0 +1,24 @@
+Name: Model
+Id: g=a16f21267be3bef83a66c1181ea62e13
+Type: ModelCategoryFolder
+Children:
+- Name: Variable1
+  Id: g=a6bd675b9c9569ebee04b9083c8f309a
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Variable2
+  Id: g=0ff1b67551273df4b7a198e2d0026340
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Variable3
+  Id: g=f1d6ab1759b8ad01b2fe41d61abe9cca
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Variable4
+  Id: g=be1d22e3ba4ae98f4dae9c32fbb2d3a3
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Variable5
+  Id: g=bfa6795d7c1f1bfc75df91430e3dbc74
+  Type: BaseDataVariableType
+  DataType: Int32
